@@ -1,0 +1,1643 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-17",
+  "releaseSource": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+  "timelineSource": "https://mcusacredtimeline.com/sources/",
+  "movies": [
+    {
+      "id": "movie-1726",
+      "slug": "iron-man",
+      "title_zh": "钢铁侠",
+      "title_en": "Iron Man",
+      "release_date": "2008-05-02",
+      "phase": 1,
+      "saga": "iron-man",
+      "release_order": 1,
+      "timeline_order": 3,
+      "essential": true,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/1726?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-1724",
+      "slug": "the-incredible-hulk",
+      "title_zh": "无敌浩克",
+      "title_en": "The Incredible Hulk",
+      "release_date": "2008-06-13",
+      "phase": 1,
+      "saga": "the-incredible-hulk",
+      "release_order": 2,
+      "timeline_order": 5,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/gKzYx79y0AQTL4UAk1cBQJ3nvrm.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/xfBnQ4mgf1jYZsscJGJjr6ce0Ar.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/1724?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-10138",
+      "slug": "iron-man-2",
+      "title_zh": "钢铁侠2",
+      "title_en": "Iron Man 2",
+      "release_date": "2010-05-07",
+      "phase": 1,
+      "saga": "iron-man",
+      "release_order": 3,
+      "timeline_order": 4,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/7lmBufEG7P7Y1HClYK3gCxYrkgS.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/10138?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-10195",
+      "slug": "thor",
+      "title_zh": "雷神",
+      "title_en": "Thor",
+      "release_date": "2011-05-06",
+      "phase": 1,
+      "saga": "thor",
+      "release_order": 4,
+      "timeline_order": 6,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/10195?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-1771",
+      "slug": "captain-america-the-first-avenger",
+      "title_zh": "美国队长",
+      "title_en": "Captain America: The First Avenger",
+      "release_date": "2011-07-22",
+      "phase": 1,
+      "saga": "captain-america",
+      "release_order": 5,
+      "timeline_order": 1,
+      "essential": true,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/yFuKvT4Vm3sKHdFY4eG6I4ldAnn.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/1771?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-24428",
+      "slug": "the-avengers",
+      "title_zh": "复仇者联盟",
+      "title_en": "The Avengers",
+      "release_date": "2012-05-04",
+      "phase": 1,
+      "saga": "avengers",
+      "release_order": 6,
+      "timeline_order": 7,
+      "essential": true,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/24428?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-68721",
+      "slug": "iron-man-3",
+      "title_zh": "钢铁侠3",
+      "title_en": "Iron Man 3",
+      "release_date": "2013-05-03",
+      "phase": 2,
+      "saga": "iron-man",
+      "release_order": 7,
+      "timeline_order": 9,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/qhPtAc1TKbMPqNvcdXSOn9Bn7hZ.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/iVped1djsF0tvGkvnHbzsE3ZPTF.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/68721?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-76338",
+      "slug": "thor-the-dark-world",
+      "title_zh": "雷神2：黑暗世界",
+      "title_en": "Thor: The Dark World",
+      "release_date": "2013-11-08",
+      "phase": 2,
+      "saga": "thor",
+      "release_order": 8,
+      "timeline_order": 8,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/wp6OxE4poJ4G7c0U2ZIXasTSMR7.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/5QEOy0QEpad9QsXeMxuGHPXMale.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/76338?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-100402",
+      "slug": "captain-america-the-winter-soldier",
+      "title_zh": "美国队长2：冬日战士",
+      "title_en": "Captain America: The Winter Soldier",
+      "release_date": "2014-04-04",
+      "phase": 2,
+      "saga": "captain-america",
+      "release_order": 9,
+      "timeline_order": 10,
+      "essential": true,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/5YAssBZnyFJ8uAUf6iWNH1o0MjO.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/100402?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-118340",
+      "slug": "guardians-of-the-galaxy",
+      "title_zh": "银河护卫队",
+      "title_en": "Guardians of the Galaxy",
+      "release_date": "2014-08-01",
+      "phase": 2,
+      "saga": "guardians",
+      "release_order": 10,
+      "timeline_order": 11,
+      "essential": true,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/uLtVbjvS1O7gXL8lUOwsFOH4man.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/118340?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-99861",
+      "slug": "avengers-age-of-ultron",
+      "title_zh": "复仇者联盟2：奥创纪元",
+      "title_en": "Avengers: Age of Ultron",
+      "release_date": "2015-05-01",
+      "phase": 2,
+      "saga": "avengers",
+      "release_order": 11,
+      "timeline_order": 13,
+      "essential": true,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/kIBK5SKwgqIIuRKhhWrJn3XkbPq.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/99861?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-102899",
+      "slug": "ant-man",
+      "title_zh": "蚁人",
+      "title_en": "Ant-Man",
+      "release_date": "2015-07-17",
+      "phase": 2,
+      "saga": "ant-man",
+      "release_order": 12,
+      "timeline_order": 14,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/rQRnQfUl3kfp78nCWq8Ks04vnq1.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/1K3JmSNUN8OpjYsCjc0Hy0SYxAb.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/102899?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-271110",
+      "slug": "captain-america-civil-war",
+      "title_zh": "美国队长3：内战",
+      "title_en": "Captain America: Civil War",
+      "release_date": "2016-05-06",
+      "phase": 3,
+      "saga": "captain-america",
+      "release_order": 13,
+      "timeline_order": 15,
+      "essential": true,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/wdwcOBMkt3zmPQuEMxB3FUtMio2.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/271110?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-284052",
+      "slug": "doctor-strange",
+      "title_zh": "奇异博士",
+      "title_en": "Doctor Strange",
+      "release_date": "2016-11-04",
+      "phase": 3,
+      "saga": "doctor-strange",
+      "release_order": 14,
+      "timeline_order": 19,
+      "essential": true,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/xf8PbyQcR5ucXErmZNzdKR0s8ya.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/kkoiH8ZWxJ9WSAjOadGtuHUQxbm.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/284052?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-283995",
+      "slug": "guardians-of-the-galaxy-vol-2",
+      "title_zh": "银河护卫队2",
+      "title_en": "Guardians of the Galaxy Vol. 2",
+      "release_date": "2017-05-05",
+      "phase": 3,
+      "saga": "guardians",
+      "release_order": 15,
+      "timeline_order": 12,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/y4MBh0EjBlMuOzv9axM4qJlmhzz.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/aJn9XeesqsrSLKcHfHP4u5985hn.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/283995?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-315635",
+      "slug": "spider-man-homecoming",
+      "title_zh": "蜘蛛侠：英雄归来",
+      "title_en": "Spider-Man: Homecoming",
+      "release_date": "2017-07-07",
+      "phase": 3,
+      "saga": "spider-man",
+      "release_order": 16,
+      "timeline_order": 18,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/315635?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-284053",
+      "slug": "thor-ragnarok",
+      "title_zh": "雷神3：诸神黄昏",
+      "title_en": "Thor: Ragnarok",
+      "release_date": "2017-11-03",
+      "phase": 3,
+      "saga": "thor",
+      "release_order": 17,
+      "timeline_order": 20,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/vLmHH8jAy8Jq8uBsLucd3592WGh.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/284053?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-284054",
+      "slug": "black-panther",
+      "title_zh": "黑豹",
+      "title_en": "Black Panther",
+      "release_date": "2018-02-16",
+      "phase": 3,
+      "saga": "black-panther",
+      "release_order": 18,
+      "timeline_order": 17,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/284054?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-299536",
+      "slug": "avengers-infinity-war",
+      "title_zh": "复仇者联盟3：无限战争",
+      "title_en": "Avengers: Infinity War",
+      "release_date": "2018-04-27",
+      "phase": 3,
+      "saga": "avengers",
+      "release_order": 19,
+      "timeline_order": 22,
+      "essential": true,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/299536?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-363088",
+      "slug": "ant-man-and-the-wasp",
+      "title_zh": "蚁人2：黄蜂女现身",
+      "title_en": "Ant-Man and the Wasp",
+      "release_date": "2018-07-06",
+      "phase": 3,
+      "saga": "ant-man",
+      "release_order": 20,
+      "timeline_order": 21,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/4YDAODnSkxtPjvDDSJjm1JLIz0i.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/iYdgEUE2W2aJkgqfSjf1x3gFfuV.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/363088?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-299537",
+      "slug": "captain-marvel",
+      "title_zh": "惊奇队长",
+      "title_en": "Captain Marvel",
+      "release_date": "2019-03-08",
+      "phase": 3,
+      "saga": "captain-marvel",
+      "release_order": 21,
+      "timeline_order": 2,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/qAzYK4YPSWDc7aa4R43LcwRIAyb.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/299537?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-299534",
+      "slug": "avengers-endgame",
+      "title_zh": "复仇者联盟4：终局之战",
+      "title_en": "Avengers: Endgame",
+      "release_date": "2019-04-26",
+      "phase": 3,
+      "saga": "avengers",
+      "release_order": 22,
+      "timeline_order": 23,
+      "essential": true,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/299534?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-429617",
+      "slug": "spider-man-far-from-home",
+      "title_zh": "蜘蛛侠：英雄远征",
+      "title_en": "Spider-Man: Far From Home",
+      "release_date": "2019-07-02",
+      "phase": 3,
+      "saga": "spider-man",
+      "release_order": 23,
+      "timeline_order": 25,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/34jW8LvjRplM8Pv06cBFDpLlenR.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/429617?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-497698",
+      "slug": "black-widow",
+      "title_zh": "黑寡妇",
+      "title_en": "Black Widow",
+      "release_date": "2021-07-09",
+      "phase": 4,
+      "saga": "black-widow",
+      "release_order": 24,
+      "timeline_order": 16,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/qAZ0pzat24kLdO3o8ejmbLxyOac.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/keIxh0wPr2Ymj0Btjh4gW7JJ89e.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/497698?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-566525",
+      "slug": "shang-chi-and-the-legend-of-the-ten-rings",
+      "title_zh": "尚气与十环传奇",
+      "title_en": "Shang-Chi and the Legend of the Ten Rings",
+      "release_date": "2021-09-03",
+      "phase": 4,
+      "saga": "shang-chi",
+      "release_order": 25,
+      "timeline_order": 24,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/zxWAv1A34kdYslBi4ekMDtgIGUt.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/566525?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-524434",
+      "slug": "eternals",
+      "title_zh": "永恒族",
+      "title_en": "Eternals",
+      "release_date": "2021-11-05",
+      "phase": 4,
+      "saga": "eternals",
+      "release_order": 26,
+      "timeline_order": 26,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/lFByFSLV5WDJEv3KabbdAF959F2.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/c6H7Z4u73ir3cIoCteuhJh7UCAR.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/524434?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-634649",
+      "slug": "spider-man-no-way-home",
+      "title_zh": "蜘蛛侠：英雄无归",
+      "title_en": "Spider-Man: No Way Home",
+      "release_date": "2021-12-17",
+      "phase": 4,
+      "saga": "spider-man",
+      "release_order": 27,
+      "timeline_order": 27,
+      "essential": true,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/634649?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-453395",
+      "slug": "doctor-strange-in-the-multiverse-of-madness",
+      "title_zh": "奇异博士2：疯狂多元宇宙",
+      "title_en": "Doctor Strange in the Multiverse of Madness",
+      "release_date": "2022-05-06",
+      "phase": 4,
+      "saga": "doctor-strange",
+      "release_order": 28,
+      "timeline_order": 28,
+      "essential": true,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/dS7WNjAy8kD3Ad096IlpmKFxzN5.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/AdyJH8kDm8xT8IKTlgpEC15ny4u.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/453395?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-616037",
+      "slug": "thor-love-and-thunder",
+      "title_zh": "雷神4：爱与雷霆",
+      "title_en": "Thor: Love and Thunder",
+      "release_date": "2022-07-08",
+      "phase": 4,
+      "saga": "thor",
+      "release_order": 29,
+      "timeline_order": 29,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/pIkRyD18kl4FhoCNQuWxWu5cBLM.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/jsoz1HlxczSuTx0mDl2h0lxy36l.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/616037?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-505642",
+      "slug": "black-panther-wakanda-forever",
+      "title_zh": "黑豹2：瓦坎达万岁",
+      "title_en": "Black Panther: Wakanda Forever",
+      "release_date": "2022-11-11",
+      "phase": 4,
+      "saga": "black-panther",
+      "release_order": 30,
+      "timeline_order": 30,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/sv1xJUazXeYqALzczSZ3O6nkH75.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/83H0C66AcvkwpG2738VCTHMY9uv.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/505642?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-640146",
+      "slug": "ant-man-and-the-wasp-quantumania",
+      "title_zh": "蚁人与黄蜂女：量子狂潮",
+      "title_en": "Ant-Man and the Wasp: Quantumania",
+      "release_date": "2023-02-17",
+      "phase": 5,
+      "saga": "ant-man",
+      "release_order": 31,
+      "timeline_order": 31,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/14SLpyaZRyld83ERrxbjvD73D6Q.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/m8JTwHFwX7I7JY5fPe4SjqejWag.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/640146?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-447365",
+      "slug": "guardians-of-the-galaxy-vol-3",
+      "title_zh": "银河护卫队3",
+      "title_en": "Guardians of the Galaxy Vol. 3",
+      "release_date": "2023-05-05",
+      "phase": 5,
+      "saga": "guardians",
+      "release_order": 32,
+      "timeline_order": 32,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/5YZbUmjbMa3ClvSW1Wj3D6XGolb.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/447365?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-609681",
+      "slug": "the-marvels",
+      "title_zh": "惊奇队长2",
+      "title_en": "The Marvels",
+      "release_date": "2023-11-10",
+      "phase": 5,
+      "saga": "captain-marvel",
+      "release_order": 33,
+      "timeline_order": 33,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/feSiISwgEpVzR1v3zv2n2AU4ANJ.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/609681?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-533535",
+      "slug": "deadpool-and-wolverine",
+      "title_zh": "死侍与金刚狼",
+      "title_en": "Deadpool & Wolverine",
+      "release_date": "2024-07-26",
+      "phase": 5,
+      "saga": "deadpool",
+      "release_order": 34,
+      "timeline_order": 34,
+      "essential": true,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/533535?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-822119",
+      "slug": "captain-america-brave-new-world",
+      "title_zh": "美国队长4",
+      "title_en": "Captain America: Brave New World",
+      "release_date": "2025-02-14",
+      "phase": 5,
+      "saga": "captain-america",
+      "release_order": 35,
+      "timeline_order": 35,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/pzIddUEMWhWzfvLI3TwxUG2wGoi.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/ce3prrjh9ZehEl5JinNqr4jIeaB.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/822119?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-986056",
+      "slug": "thunderbolts",
+      "title_zh": "雷霆特攻队*",
+      "title_en": "Thunderbolts*",
+      "release_date": "2025-05-02",
+      "phase": 5,
+      "saga": "avengers",
+      "release_order": 36,
+      "timeline_order": 36,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/986056?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-617126",
+      "slug": "the-fantastic-four-first-steps",
+      "title_zh": "神奇四侠：初露锋芒",
+      "title_en": "The Fantastic Four: First Steps",
+      "release_date": "2025-07-25",
+      "phase": 6,
+      "saga": "fantastic-four",
+      "release_order": 37,
+      "timeline_order": 37,
+      "essential": true,
+      "status": "released",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/617126?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-969681",
+      "slug": "spider-man-brand-new-day",
+      "title_zh": "蜘蛛侠：崭新之日",
+      "title_en": "Spider-Man: Brand New Day",
+      "release_date": "2026-07-31",
+      "phase": 6,
+      "saga": "spider-man",
+      "release_order": 38,
+      "timeline_order": 38,
+      "essential": false,
+      "status": "released",
+      "source_url": "https://www.sonypictures.com/movies/spidermanbrandnewday",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/969681?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "movie-1003596",
+      "slug": "avengers-doomsday",
+      "title_zh": "复仇者联盟：毁灭之日",
+      "title_en": "Avengers: Doomsday",
+      "release_date": "2026-12-18",
+      "phase": 6,
+      "saga": "avengers",
+      "release_order": 39,
+      "timeline_order": null,
+      "essential": false,
+      "status": "upcoming",
+      "source_url": "https://movies.disney.com/avengers-doomsday",
+      "poster_url": "https://media.themoviedb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_source_url": "https://www.themoviedb.org/movie/1003596?language=en-US",
+      "verified_at": "2026-12-17"
+    }
+  ],
+  "series": [
+    {
+      "id": "tv-85271",
+      "slug": "wandavision",
+      "title_zh": "旺达幻视",
+      "title_en": "WandaVision",
+      "release_date": "2021-01-15",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "tv-85271:s1:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-85271:s1:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-85271:s1:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-85271:s1:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-85271:s1:e5",
+              "number": 5
+            },
+            {
+              "id": "tv-85271:s1:e6",
+              "number": 6
+            },
+            {
+              "id": "tv-85271:s1:e7",
+              "number": 7
+            },
+            {
+              "id": "tv-85271:s1:e8",
+              "number": 8
+            },
+            {
+              "id": "tv-85271:s1:e9",
+              "number": 9
+            }
+          ]
+        }
+      ],
+      "poster_url": "https://media.themoviedb.org/t/p/w500/glKDfE6btIRcVB5zrjspRIs4r52.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/cq62fLH3vwOmiaLKMqkDI86tPtH.jpg",
+      "image_source_url": "https://www.themoviedb.org/tv/85271?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "tv-88396",
+      "slug": "the-falcon-and-the-winter-soldier",
+      "title_zh": "猎鹰与冬兵",
+      "title_en": "The Falcon and the Winter Soldier",
+      "release_date": "2021-03-19",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "tv-88396:s1:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-88396:s1:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-88396:s1:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-88396:s1:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-88396:s1:e5",
+              "number": 5
+            },
+            {
+              "id": "tv-88396:s1:e6",
+              "number": 6
+            }
+          ]
+        }
+      ],
+      "poster_url": "https://media.themoviedb.org/t/p/w500/6kbAMLteGO8yyewYau6bJ683sw7.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/aTjbqMONy77fHJrIYu14g1F0d5h.jpg",
+      "image_source_url": "https://www.themoviedb.org/tv/88396?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "tv-84958",
+      "slug": "loki",
+      "title_zh": "洛基",
+      "title_en": "Loki",
+      "release_date": "2021-06-09",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "tv-84958:s1:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-84958:s1:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-84958:s1:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-84958:s1:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-84958:s1:e5",
+              "number": 5
+            },
+            {
+              "id": "tv-84958:s1:e6",
+              "number": 6
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "episodes": [
+            {
+              "id": "tv-84958:s2:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-84958:s2:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-84958:s2:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-84958:s2:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-84958:s2:e5",
+              "number": 5
+            },
+            {
+              "id": "tv-84958:s2:e6",
+              "number": 6
+            }
+          ]
+        }
+      ],
+      "poster_url": "https://media.themoviedb.org/t/p/w500/kEl2t3OhXc3Zb9FBh1AuYzRTgZp.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/q3jHCb4dMfYF6ojikKuHd6LscxC.jpg",
+      "image_source_url": "https://www.themoviedb.org/tv/84958?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "tv-91363",
+      "slug": "what-if",
+      "title_zh": "假如…？",
+      "title_en": "What If…?",
+      "release_date": "2021-08-11",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "tv-91363:s1:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-91363:s1:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-91363:s1:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-91363:s1:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-91363:s1:e5",
+              "number": 5
+            },
+            {
+              "id": "tv-91363:s1:e6",
+              "number": 6
+            },
+            {
+              "id": "tv-91363:s1:e7",
+              "number": 7
+            },
+            {
+              "id": "tv-91363:s1:e8",
+              "number": 8
+            },
+            {
+              "id": "tv-91363:s1:e9",
+              "number": 9
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "episodes": [
+            {
+              "id": "tv-91363:s2:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-91363:s2:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-91363:s2:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-91363:s2:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-91363:s2:e5",
+              "number": 5
+            },
+            {
+              "id": "tv-91363:s2:e6",
+              "number": 6
+            },
+            {
+              "id": "tv-91363:s2:e7",
+              "number": 7
+            },
+            {
+              "id": "tv-91363:s2:e8",
+              "number": 8
+            },
+            {
+              "id": "tv-91363:s2:e9",
+              "number": 9
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "episodes": [
+            {
+              "id": "tv-91363:s3:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-91363:s3:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-91363:s3:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-91363:s3:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-91363:s3:e5",
+              "number": 5
+            },
+            {
+              "id": "tv-91363:s3:e6",
+              "number": 6
+            },
+            {
+              "id": "tv-91363:s3:e7",
+              "number": 7
+            },
+            {
+              "id": "tv-91363:s3:e8",
+              "number": 8
+            }
+          ]
+        }
+      ],
+      "poster_url": "https://media.themoviedb.org/t/p/w500/k9W9SXHjQCUkn9FEsCstrEPkBuM.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/jnzoh5qoxRLFRIQAxnl6D3RStPC.jpg",
+      "image_source_url": "https://www.themoviedb.org/tv/91363?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "tv-88329",
+      "slug": "hawkeye",
+      "title_zh": "鹰眼",
+      "title_en": "Hawkeye",
+      "release_date": "2021-11-24",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "tv-88329:s1:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-88329:s1:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-88329:s1:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-88329:s1:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-88329:s1:e5",
+              "number": 5
+            },
+            {
+              "id": "tv-88329:s1:e6",
+              "number": 6
+            }
+          ]
+        }
+      ],
+      "poster_url": "https://media.themoviedb.org/t/p/w500/ct5pNE5dDHryHLDnxyZPYcqO1sz.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/uHESULlKh7VSc0MRcqfyIf9Alk4.jpg",
+      "image_source_url": "https://www.themoviedb.org/tv/88329?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "tv-92749",
+      "slug": "moon-knight",
+      "title_zh": "月光骑士",
+      "title_en": "Moon Knight",
+      "release_date": "2022-03-30",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "tv-92749:s1:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-92749:s1:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-92749:s1:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-92749:s1:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-92749:s1:e5",
+              "number": 5
+            },
+            {
+              "id": "tv-92749:s1:e6",
+              "number": 6
+            }
+          ]
+        }
+      ],
+      "poster_url": "https://media.themoviedb.org/t/p/w500/x6FsYvt33846IQnDSFxla9j0RX8.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/1uegR4uAxRxiMyX4nQnpzbXhrTw.jpg",
+      "image_source_url": "https://www.themoviedb.org/tv/92749?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "tv-92782",
+      "slug": "ms-marvel",
+      "title_zh": "惊奇少女",
+      "title_en": "Ms. Marvel",
+      "release_date": "2022-06-08",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "tv-92782:s1:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-92782:s1:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-92782:s1:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-92782:s1:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-92782:s1:e5",
+              "number": 5
+            },
+            {
+              "id": "tv-92782:s1:e6",
+              "number": 6
+            }
+          ]
+        }
+      ],
+      "poster_url": "https://media.themoviedb.org/t/p/w500/3HWWh92kZbD7odwJX7nKmXNZsYo.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/mfcLUWASJghU8MTNK38eYktfE83.jpg",
+      "image_source_url": "https://www.themoviedb.org/tv/92782?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "tv-92783",
+      "slug": "she-hulk-attorney-at-law",
+      "title_zh": "女浩克",
+      "title_en": "She-Hulk: Attorney at Law",
+      "release_date": "2022-08-18",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "tv-92783:s1:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-92783:s1:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-92783:s1:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-92783:s1:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-92783:s1:e5",
+              "number": 5
+            },
+            {
+              "id": "tv-92783:s1:e6",
+              "number": 6
+            },
+            {
+              "id": "tv-92783:s1:e7",
+              "number": 7
+            },
+            {
+              "id": "tv-92783:s1:e8",
+              "number": 8
+            },
+            {
+              "id": "tv-92783:s1:e9",
+              "number": 9
+            }
+          ]
+        }
+      ],
+      "poster_url": "https://media.themoviedb.org/t/p/w500/5xz2orV8f0usyrfGNshcoXHmiaV.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/eljErfkQUcFUgQkI4I1soZcH8MW.jpg",
+      "image_source_url": "https://www.themoviedb.org/tv/92783?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "tv-114472",
+      "slug": "secret-invasion",
+      "title_zh": "秘密入侵",
+      "title_en": "Secret Invasion",
+      "release_date": "2023-06-21",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "tv-114472:s1:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-114472:s1:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-114472:s1:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-114472:s1:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-114472:s1:e5",
+              "number": 5
+            },
+            {
+              "id": "tv-114472:s1:e6",
+              "number": 6
+            }
+          ]
+        }
+      ],
+      "poster_url": "https://media.themoviedb.org/t/p/w500/3rINdUPSy9AklJg74jWHOyUXuZd.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/6mOK9j99OFlxGc3ird2jWUeUha9.jpg",
+      "image_source_url": "https://www.themoviedb.org/tv/114472?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "tv-122226",
+      "slug": "echo",
+      "title_zh": "回声",
+      "title_en": "Echo",
+      "release_date": "2024-01-09",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "tv-122226:s1:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-122226:s1:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-122226:s1:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-122226:s1:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-122226:s1:e5",
+              "number": 5
+            }
+          ]
+        }
+      ],
+      "poster_url": "https://media.themoviedb.org/t/p/w500/vFyJH630cF68LohVYjQW49074Sy.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/u3ySnWqSjM3jedYgJZTR7RWRDDm.jpg",
+      "image_source_url": "https://www.themoviedb.org/tv/122226?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "tv-138501",
+      "slug": "agatha-all-along",
+      "title_zh": "阿加莎",
+      "title_en": "Agatha All Along",
+      "release_date": "2024-09-18",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "tv-138501:s1:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-138501:s1:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-138501:s1:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-138501:s1:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-138501:s1:e5",
+              "number": 5
+            },
+            {
+              "id": "tv-138501:s1:e6",
+              "number": 6
+            },
+            {
+              "id": "tv-138501:s1:e7",
+              "number": 7
+            },
+            {
+              "id": "tv-138501:s1:e8",
+              "number": 8
+            },
+            {
+              "id": "tv-138501:s1:e9",
+              "number": 9
+            }
+          ]
+        }
+      ],
+      "poster_url": "https://media.themoviedb.org/t/p/w500/mGsxKwXUjojitRv2E9qMTbxbBRd.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/tYLXJW1sZQU09VWY1BhSVPKGIwc.jpg",
+      "image_source_url": "https://www.themoviedb.org/tv/138501?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "tv-202555",
+      "slug": "daredevil-born-again",
+      "title_zh": "夜魔侠：重生",
+      "title_en": "Daredevil: Born Again",
+      "release_date": "2025-03-04",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "tv-202555:s1:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-202555:s1:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-202555:s1:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-202555:s1:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-202555:s1:e5",
+              "number": 5
+            },
+            {
+              "id": "tv-202555:s1:e6",
+              "number": 6
+            },
+            {
+              "id": "tv-202555:s1:e7",
+              "number": 7
+            },
+            {
+              "id": "tv-202555:s1:e8",
+              "number": 8
+            },
+            {
+              "id": "tv-202555:s1:e9",
+              "number": 9
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "episodes": [
+            {
+              "id": "tv-202555:s2:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-202555:s2:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-202555:s2:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-202555:s2:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-202555:s2:e5",
+              "number": 5
+            },
+            {
+              "id": "tv-202555:s2:e6",
+              "number": 6
+            },
+            {
+              "id": "tv-202555:s2:e7",
+              "number": 7
+            },
+            {
+              "id": "tv-202555:s2:e8",
+              "number": 8
+            }
+          ]
+        }
+      ],
+      "poster_url": "https://media.themoviedb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/qrTAc0ZtQ859Qu5O8cixJzNJpQs.jpg",
+      "image_source_url": "https://www.themoviedb.org/tv/202555?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "tv-114471",
+      "slug": "ironheart",
+      "title_zh": "钢铁之心",
+      "title_en": "Ironheart",
+      "release_date": "2025-06-24",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "tv-114471:s1:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-114471:s1:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-114471:s1:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-114471:s1:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-114471:s1:e5",
+              "number": 5
+            },
+            {
+              "id": "tv-114471:s1:e6",
+              "number": 6
+            }
+          ]
+        }
+      ],
+      "poster_url": "https://media.themoviedb.org/t/p/w500/dOh6MJpdlQhYpLBhzhNQeYGKTZ5.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/vno2LrEQr3lTOk3U1G1ihZsy64b.jpg",
+      "image_source_url": "https://www.themoviedb.org/tv/114471?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "tv-241388",
+      "slug": "eyes-of-wakanda",
+      "title_zh": "瓦坎达之眼",
+      "title_en": "Eyes of Wakanda",
+      "release_date": "2025-08-01",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "tv-241388:s1:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-241388:s1:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-241388:s1:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-241388:s1:e4",
+              "number": 4
+            }
+          ]
+        }
+      ],
+      "poster_url": "https://media.themoviedb.org/t/p/w500/yuOfb1MgnaGPa4guzV0n1IFYVGN.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/cWO5NDkKqpOuwxu4vFc4PtL8aNF.jpg",
+      "image_source_url": "https://www.themoviedb.org/tv/241388?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "tv-138505",
+      "slug": "marvel-zombies",
+      "title_zh": "漫威丧尸",
+      "title_en": "Marvel Zombies",
+      "release_date": "2025-09-24",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "tv-138505:s1:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-138505:s1:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-138505:s1:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-138505:s1:e4",
+              "number": 4
+            }
+          ]
+        }
+      ],
+      "poster_url": "https://media.themoviedb.org/t/p/w500/mwKj9ERGFXsWot0nXgQ5yMQf9I7.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/lxQMxqao3vs2ehxESrkQU6acU86.jpg",
+      "image_source_url": "https://www.themoviedb.org/tv/138505?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "tv-198178",
+      "slug": "wonder-man",
+      "title_zh": "奇迹人",
+      "title_en": "Wonder Man",
+      "release_date": "2026-01-27",
+      "source_url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-movies-in-order",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "tv-198178:s1:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-198178:s1:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-198178:s1:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-198178:s1:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-198178:s1:e5",
+              "number": 5
+            },
+            {
+              "id": "tv-198178:s1:e6",
+              "number": 6
+            },
+            {
+              "id": "tv-198178:s1:e7",
+              "number": 7
+            },
+            {
+              "id": "tv-198178:s1:e8",
+              "number": 8
+            }
+          ]
+        }
+      ],
+      "poster_url": "https://media.themoviedb.org/t/p/w500/2XSHwBHIvIDPpbcH4ntQIItlThG.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/ldz9THIHaV4orMsUrPT1nlQF51T.jpg",
+      "image_source_url": "https://www.themoviedb.org/tv/198178?language=en-US",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "tv-213375",
+      "slug": "visionquest",
+      "title_zh": "幻视任务",
+      "title_en": "VisionQuest",
+      "release_date": "2026-10-13",
+      "source_url": "https://thewaltdisneycompany.com/news/visionquest-finale-series-high/",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "tv-213375:s1:e1",
+              "number": 1
+            },
+            {
+              "id": "tv-213375:s1:e2",
+              "number": 2
+            },
+            {
+              "id": "tv-213375:s1:e3",
+              "number": 3
+            },
+            {
+              "id": "tv-213375:s1:e4",
+              "number": 4
+            },
+            {
+              "id": "tv-213375:s1:e5",
+              "number": 5
+            },
+            {
+              "id": "tv-213375:s1:e6",
+              "number": 6
+            },
+            {
+              "id": "tv-213375:s1:e7",
+              "number": 7
+            },
+            {
+              "id": "tv-213375:s1:e8",
+              "number": 8
+            }
+          ]
+        }
+      ],
+      "poster_url": "https://media.themoviedb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+      "backdrop_url": "https://media.themoviedb.org/t/p/w1280/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
+      "image_source_url": "https://www.themoviedb.org/tv/213375?language=en-US",
+      "verified_at": "2026-12-17"
+    }
+  ]
+}
